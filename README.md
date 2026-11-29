@@ -381,3 +381,9 @@ pip install -r requirements.txt
 Sample code, provided as-is for the event, free to reuse.
 [`Qwen/Qwen3-8B`](https://huggingface.co/Qwen/Qwen3-8B) and
 [`openai/gpt-oss-20b`](https://huggingface.co/openai/gpt-oss-20b) are under their own licenses.
+
+---
+
+## Portfolio
+
+Explore related AI engineering, data, and analytics work in [Perumal Marimuthu's portfolio](https://perumal100.github.io/Portfolio/).
